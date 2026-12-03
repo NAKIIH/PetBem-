@@ -1,0 +1,71 @@
+/* Tokens de design do PetBem. Todos os estilos devem usar estas variáveis. */
+:root {
+  /* Paleta aprovada */
+  --creme: #FAF0E6;
+  --bege: #F4DFCB;
+  --caramelo: #C87940;
+  --marrom: #56392C;
+  --verde-salvia: #A9B989;
+  --amarelo-pastel: #F1CC7D;
+
+  /* Derivados para contraste (WCAG AA): caramelo puro sobre creme fica abaixo de 4,5:1,
+     então textos e botões usam o caramelo escuro. O caramelo puro fica para detalhes e ícones. */
+  --caramelo-escuro: #8F4F1F;
+  --marrom-suave: #6E4F40;      /* texto secundário */
+  --verde-escuro: #4F5E34;      /* texto sobre verde-sálvia claro */
+  --branco-quente: #FFFAF4;     /* superfícies elevadas */
+  --cor-perigo: #9B2F2F;        /* exclusão e erros (contraste ≈ 7:1 sobre o creme) */
+  --cor-perigo-fundo: #F8E1DA;
+  --cor-ok-fundo: #E4E9D2;
+
+  /* Papéis */
+  --cor-fundo: var(--creme);
+  --cor-superficie: var(--bege);
+  --cor-superficie-elevada: var(--branco-quente);
+  --cor-texto: var(--marrom);
+  --cor-texto-secundario: var(--marrom-suave);
+  --cor-acao: var(--caramelo-escuro);
+  --cor-acao-texto: var(--branco-quente);
+  --cor-destaque: var(--caramelo);
+  --cor-contorno: var(--marrom);
+  --cor-foco: var(--marrom);
+
+  /* Tipografia */
+  --fonte-titulo: 'Fredoka', 'Nunito', 'Segoe UI Rounded', system-ui, sans-serif;
+  --fonte-texto: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --texto-xs: 0.8125rem;
+  --texto-sm: 0.9375rem;
+  --texto-md: 1rem;
+  --texto-lg: 1.25rem;
+  --titulo-md: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+  --titulo-lg: clamp(2rem, 1.5rem + 2.5vw, 3rem);
+
+  /* Espaçamento */
+  --esp-1: 0.25rem;
+  --esp-2: 0.5rem;
+  --esp-3: 0.75rem;
+  --esp-4: 1rem;
+  --esp-5: 1.5rem;
+  --esp-6: 2rem;
+  --esp-7: 3rem;
+  --esp-8: 4rem;
+
+  /* Bordas */
+  --raio-sm: 0.75rem;
+  --raio-md: 1.25rem;
+  --raio-lg: 2rem;
+  --raio-pilula: 999px;
+  --borda: 2px solid var(--cor-contorno);
+  --borda-suave: 1.5px solid rgba(86, 57, 44, 0.22);
+
+  /* Sombras */
+  --sombra-sm: 0 2px 6px rgba(86, 57, 44, 0.12);
+  --sombra-md: 0 8px 20px rgba(86, 57, 44, 0.14);
+
+  /* Movimento */
+  --transicao: 160ms ease;
+
+  /* Layout */
+  --largura-max: 72rem;
+  --altura-nav-inferior: 4.5rem;
+}

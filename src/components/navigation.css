@@ -1,0 +1,105 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--cor-fundo);
+  border-bottom: var(--borda-suave);
+}
+.site-header__inner {
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: var(--esp-3) var(--esp-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-3);
+}
+
+/* Marca */
+.logo { display: inline-flex; align-items: center; gap: var(--esp-2); color: var(--cor-texto); text-decoration: none; }
+.logo__img { display: block; width: 2.5rem; height: auto; }
+.logo__texto { font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.5rem; }
+
+/* Animal ativo */
+.pet-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-2);
+  min-height: 2.75rem;
+  padding: var(--esp-1) var(--esp-4) var(--esp-1) var(--esp-1);
+  border: var(--borda-suave);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-texto);
+  text-decoration: none;
+}
+.pet-chip__avatar {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--amarelo-pastel);
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  overflow: hidden;
+}
+.pet-chip__foto { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pet-chip__nome { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pet-chip__texto { display: flex; flex-direction: column; line-height: 1.15; }
+.pet-chip__rotulo { font-size: var(--texto-xs); color: var(--cor-texto-secundario); }
+.pet-chip__nome { font-size: var(--texto-sm); font-weight: 700; }
+
+/* Navegação do desktop */
+.main-nav ul, .bottom-nav ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.main-nav ul { gap: var(--esp-1); }
+.main-nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-2);
+  min-height: 2.75rem;
+  padding: var(--esp-2) var(--esp-4);
+  border-radius: var(--raio-pilula);
+  color: var(--cor-texto);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background var(--transicao);
+}
+.main-nav__link:hover { background: var(--cor-superficie); }
+.main-nav__link[aria-current='page'] { background: var(--cor-superficie); box-shadow: inset 0 -3px 0 var(--caramelo); }
+
+/* Navegação inferior (oculta no desktop) */
+.bottom-nav { display: none; }
+
+@media (max-width: 47.99em) {
+  .main-nav { display: none; }
+  .pet-chip__rotulo { display: none; }
+  .logo__texto { font-size: 1.3rem; }
+
+  .bottom-nav {
+    display: block;
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 30;
+    background: var(--cor-superficie-elevada);
+    border-top: var(--borda);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .bottom-nav ul { justify-content: space-around; }
+  .bottom-nav li { flex: 1; }
+  .bottom-nav__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: var(--altura-nav-inferior);
+    padding: var(--esp-2) var(--esp-1);
+    color: var(--cor-texto);
+    font-size: var(--texto-xs);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .bottom-nav__link[aria-current='page'] { background: var(--cor-superficie); box-shadow: inset 0 3px 0 var(--caramelo); }
+  .bottom-nav__link:focus-visible { outline-offset: -4px; }
+}

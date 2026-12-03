@@ -1,0 +1,139 @@
+/* Meu Pet */
+
+/* Avatar (foto ou pata) */
+.pet-avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--amarelo-pastel);
+}
+.pet-avatar--pequeno { width: 2.5rem; height: 2.5rem; }
+.pet-avatar--grande { width: 7.5rem; height: 7.5rem; border-radius: var(--raio-md); }
+.pet-avatar__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pet-avatar__pata { width: 62%; height: 62%; }
+
+/* Estado vazio */
+.vazio { text-align: center; max-width: 30rem; margin: var(--esp-5) auto; }
+.vazio__arte { width: 100%; max-width: 15rem; height: auto; }
+.vazio p { color: var(--cor-texto-secundario); }
+
+/* Seletor de animais */
+.seletor { margin-bottom: var(--esp-5); }
+.seletor__lista { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--esp-3); }
+.seletor__item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-3);
+  min-height: 3.25rem;
+  padding: var(--esp-1) var(--esp-4) var(--esp-1) var(--esp-1);
+  border: var(--borda-suave);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-texto);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--transicao);
+}
+.seletor__item:hover { background: var(--cor-superficie); }
+.seletor__item[aria-pressed='true'] { background: var(--amarelo-pastel); border: var(--borda); }
+.seletor__texto { display: flex; flex-direction: column; line-height: 1.2; }
+.seletor__nome { font-weight: 700; max-width: 10rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.seletor__especie { font-size: var(--texto-xs); color: var(--cor-texto-secundario); }
+.seletor__item--novo { padding-left: var(--esp-4); border-style: dashed; }
+.seletor__mais { font-size: 1.5rem; line-height: 1; font-weight: 700; }
+
+/* Ficha */
+.ficha { background: var(--cor-superficie-elevada); border: var(--borda-suave); border-radius: var(--raio-lg); padding: var(--esp-5) var(--esp-4); }
+.ficha__cabeca { display: grid; gap: var(--esp-4); justify-items: center; text-align: center; }
+.ficha__moldura {
+  padding: 6px;
+  background: var(--branco-quente);
+  border: var(--borda);
+  border-radius: calc(var(--raio-md) + 6px);
+  box-shadow: var(--sombra-sm);
+  transform: rotate(-2deg);
+}
+.ficha__identidade h2 { margin-bottom: var(--esp-1); overflow-wrap: anywhere; }
+.ficha__identidade h2:focus { outline: none; }
+.ficha__sub { margin: 0 0 var(--esp-3); color: var(--cor-texto-secundario); }
+.ficha__chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-2); }
+.ficha__chips li { padding: var(--esp-1) var(--esp-3); border-radius: var(--raio-pilula); background: var(--cor-superficie); font-size: var(--texto-sm); font-weight: 700; }
+.ficha__acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-2); }
+
+@media (min-width: 48em) {
+  .ficha { padding: var(--esp-5); }
+  .ficha__cabeca { grid-template-columns: auto 1fr auto; justify-items: start; text-align: left; align-items: center; gap: var(--esp-5); }
+  .ficha__chips { justify-content: flex-start; }
+  .ficha__acoes { flex-direction: column; justify-content: flex-start; }
+}
+
+/* Abas */
+.abas { display: flex; gap: var(--esp-1); margin-top: var(--esp-5); border-bottom: var(--borda-suave); overflow-x: auto; }
+.abas__aba {
+  min-height: 2.75rem;
+  padding: var(--esp-2) var(--esp-4);
+  border: 0;
+  border-radius: var(--raio-sm) var(--raio-sm) 0 0;
+  background: transparent;
+  color: var(--cor-texto);
+  font: 700 var(--texto-md) var(--fonte-texto);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.abas__aba:hover { background: var(--cor-superficie); }
+.abas__aba[aria-selected='true'] { background: var(--cor-superficie); box-shadow: inset 0 -3px 0 var(--caramelo); }
+.abas__aba:focus-visible { outline-offset: -3px; }
+.abas__painel { padding-top: var(--esp-5); }
+.abas__painel h3 { font-size: var(--texto-lg); }
+
+/* Informações */
+.dados { margin: 0; display: grid; gap: var(--esp-3) var(--esp-5); grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+.dados dt { font-size: var(--texto-xs); font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--cor-texto-secundario); }
+.dados dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+
+/* Texto editável (comportamento, observações) */
+.texto-editavel { margin-bottom: var(--esp-5); }
+.texto-editavel__topo { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3); margin-bottom: var(--esp-2); }
+.texto-editavel__topo h3 { margin: 0; }
+.texto-editavel__texto { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+.texto-editavel__vazio { margin: 0 0 var(--esp-4); color: var(--cor-texto-secundario); font-style: italic; }
+
+/* Vacinas */
+.vacinas__lista { list-style: none; margin: 0 0 var(--esp-4); padding: 0; display: grid; gap: var(--esp-3); }
+.vacinas__item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-3);
+  padding: var(--esp-3) var(--esp-4);
+  border: var(--borda-suave);
+  border-radius: var(--raio-md);
+  background: var(--cor-fundo);
+}
+.vacinas__item > div:first-child { min-width: 0; overflow-wrap: anywhere; }
+.vacinas__data { color: var(--cor-texto-secundario); }
+.vacinas__obs { margin: var(--esp-1) 0 0; font-size: var(--texto-sm); color: var(--cor-texto-secundario); }
+.vacinas__form { width: 100%; }
+
+/* Formulário do pet */
+.form-pet { max-width: 40rem; margin: 0 auto; background: var(--cor-superficie-elevada); border: var(--borda-suave); border-radius: var(--raio-lg); padding: var(--esp-5) var(--esp-4); }
+.form-pet h2:focus { outline: none; }
+.foto-campo { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-4); margin-bottom: var(--esp-2); }
+.foto-campo__acoes { display: flex; flex-wrap: wrap; gap: var(--esp-2); }
+.foto-campo__arquivo { position: relative; }
+.foto-campo__input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.foto-campo__arquivo:focus-within { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
+
+/* Aviso sobre dados locais */
+.aviso-local { margin: var(--esp-5) 0 0; font-size: var(--texto-sm); color: var(--cor-texto-secundario); text-align: center; }
+
+/* No celular as quatro abas quebram em grade 2×2, sem rolagem escondida */
+@media (max-width: 47.99em) {
+  .abas { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; border-bottom: 0; gap: var(--esp-2); }
+  .abas__aba { border-radius: var(--raio-sm); border: var(--borda-suave); white-space: normal; }
+  .abas__aba[aria-selected='true'] { border: var(--borda); }
+}
