@@ -78,3 +78,14 @@ textarea.campo__controle { resize: vertical; }
 .dialogo::backdrop { background: rgba(86, 57, 44, 0.5); }
 .dialogo__titulo { font-size: var(--texto-lg); }
 .dialogo__acoes { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--esp-3); margin-top: var(--esp-4); }
+
+/* Estados vazios e avisos de rodapé compartilhados (Meu Pet, Diário, Tradutor) */
+.vazio { text-align: center; max-width: 30rem; margin: var(--esp-5) auto; }
+.vazio__arte { width: 100%; max-width: 15rem; height: auto; }
+.vazio p { color: var(--cor-texto-secundario); }
+.texto-editavel__vazio { margin: 0 0 var(--esp-4); color: var(--cor-texto-secundario); font-style: italic; }
+.aviso-local { margin: var(--esp-5) 0 0; font-size: var(--texto-sm); color: var(--cor-texto-secundario); text-align: center; }
+
+/* Erro global (ErrorBoundary) */
+.erro-global { max-width: 32rem; margin: var(--esp-7, 4rem) auto; padding: 0 var(--esp-4); text-align: center; }
+.erro-global .acoes { justify-content: center; }

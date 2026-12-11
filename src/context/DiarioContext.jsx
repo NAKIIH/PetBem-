@@ -57,6 +57,15 @@ export function DiarioProvider({ children }) {
     return ok ? { ok, registro } : { ok, registro, motivo: 'gravacao' }
   }, [aplicar])
 
+  // Relê tudo do armazenamento (usado depois de restaurar um backup).
+  const recarregar = useCallback(() => {
+    const r = carregarDiario()
+    ref.current = r.registros
+    setRegistros(r.registros)
+    setAviso(r.aviso)
+    setErroGravacao(false)
+  }, [])
+
   const excluirRegistro = useCallback((id) => aplicar(ref.current.filter((r) => r.id !== id)), [aplicar])
 
   const valor = useMemo(() => ({
@@ -66,7 +75,8 @@ export function DiarioProvider({ children }) {
     erroGravacao,
     salvarRegistro,
     excluirRegistro,
-  }), [registros, aviso, erroGravacao, salvarRegistro, excluirRegistro])
+    recarregar,
+  }), [registros, aviso, erroGravacao, salvarRegistro, excluirRegistro, recarregar])
 
   return <DiarioContext.Provider value={valor}>{children}</DiarioContext.Provider>
 }

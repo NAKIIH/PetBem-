@@ -5,6 +5,7 @@ import MeuPetVazio from '../components/illustrations/MeuPetVazio.jsx'
 import PetSelector from '../components/pets/PetSelector.jsx'
 import PetForm from '../components/pets/PetForm.jsx'
 import PetFicha from '../components/pets/PetFicha.jsx'
+import BackupPanel from '../components/backup/BackupPanel.jsx'
 import { usePets } from '../context/PetsContext.jsx'
 import './MeuPet.css'
 
@@ -91,6 +92,7 @@ export default function MeuPet() {
           <MeuPetVazio />
           <h2 id="vazio-titulo" tabIndex={-1}>Vamos conhecer o seu pet?</h2>
           <p>Cadastre o primeiro animal para ver a ficha dele aqui. Você pode cadastrar quantos quiser e alternar entre eles.</p>
+          <p>Já usa o PetBem em outro aparelho? Use “Importar backup”, mais abaixo.</p>
           <button type="button" className="botao" onClick={() => { setMensagem(''); setModo('novo') }}>Cadastrar meu primeiro pet</button>
         </section>
       ) : (
@@ -107,6 +109,8 @@ export default function MeuPet() {
           )}
         </>
       )}
+
+      {modo === 'ver' && <BackupPanel />}
 
       <p className="aviso-local">
         Os dados dos seus pets ficam salvos apenas neste navegador e não sincronizam entre dispositivos.

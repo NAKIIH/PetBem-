@@ -3,7 +3,7 @@ import PetAvatar from './PetAvatar.jsx'
 import Vacinas from './Vacinas.jsx'
 import TextoEditavel from './TextoEditavel.jsx'
 import { obterEspecie, rotuloEspecie, rotuloSexo } from '../../data/especies.js'
-import { formatarIdade, formatarPeso, formatarData } from '../../data/idade.js'
+import { calcularIdade, formatarIdade, formatarPeso, formatarData } from '../../data/idade.js'
 
 const abas = [
   { id: 'info', rotulo: 'Informações' },
@@ -18,6 +18,12 @@ export default function PetFicha({ pet, onEditar, onExcluir, onAtualizar }) {
   const [aba, setAba] = useState('info')
   const tituloRef = useRef(null)
   const especie = obterEspecie(pet.especie)
+  // Só mostra o que foi informado, para a ficha não ficar cheia de "Não informado".
+  const chips = [
+    calcularIdade(pet) ? formatarIdade(pet) : null,
+    pet.peso?.valor != null ? formatarPeso(pet.peso) : null,
+    pet.sexo !== 'nao-informado' ? rotuloSexo(pet.sexo) : null,
+  ].filter(Boolean)
 
   const aoTeclar = (e) => {
     const i = abas.findIndex((a) => a.id === aba)
@@ -39,11 +45,11 @@ export default function PetFicha({ pet, onEditar, onExcluir, onAtualizar }) {
         <div className="ficha__identidade">
           <h2 id="ficha-titulo" ref={tituloRef} tabIndex={-1}>{pet.nome}</h2>
           <p className="ficha__sub">{rotuloEspecie(pet.especie)}{pet.raca ? ` · ${pet.raca}` : ''}</p>
-          <ul className="ficha__chips">
-            <li>{formatarIdade(pet)}</li>
-            <li>{formatarPeso(pet.peso)}</li>
-            <li>{rotuloSexo(pet.sexo)}</li>
-          </ul>
+          {chips.length > 0 && (
+            <ul className="ficha__chips">
+              {chips.map((c) => <li key={c}>{c}</li>)}
+            </ul>
+          )}
         </div>
         <div className="ficha__acoes">
           <button type="button" className="botao botao--secundario" onClick={onEditar}>Editar perfil</button>

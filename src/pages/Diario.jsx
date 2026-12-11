@@ -195,7 +195,7 @@ export default function Diario() {
       <p className="aviso-local">
         Os registros ficam salvos apenas neste navegador e não sincronizam entre dispositivos. Limpar os dados do
         navegador pode apagá-los. O Diário não faz diagnósticos: em caso de dúvida sobre a saúde do seu pet, consulte um
-        médico-veterinário.
+        médico-veterinário. Para guardar uma cópia dos registros, use o backup no <Link to="/meu-pet">Meu Pet</Link>.
       </p>
 
       <ConfirmDialog

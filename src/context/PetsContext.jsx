@@ -34,6 +34,15 @@ export function PetsProvider({ children }) {
     return () => window.removeEventListener('storage', aoMudar)
   }, [])
 
+  // Relê tudo do armazenamento (usado depois de restaurar um backup).
+  const recarregar = useCallback(() => {
+    const r = carregar()
+    estadoRef.current = r.dados
+    setEstado(r.dados)
+    setAviso(r.aviso)
+    setErroGravacao(false)
+  }, [])
+
   // foto: undefined = não mexe, null = remove, Blob = nova foto.
   const salvarPet = useCallback(async (dados, foto) => {
     const atual = estadoRef.current
@@ -93,7 +102,8 @@ export function PetsProvider({ children }) {
     atualizarPet,
     definirAtivo,
     excluirPet,
-  }), [estado, aviso, erroGravacao, salvarPet, atualizarPet, definirAtivo, excluirPet])
+    recarregar,
+  }), [estado, aviso, erroGravacao, salvarPet, atualizarPet, definirAtivo, excluirPet, recarregar])
 
   return <PetsContext.Provider value={valor}>{children}</PetsContext.Provider>
 }

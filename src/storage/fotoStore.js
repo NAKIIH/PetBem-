@@ -31,6 +31,7 @@ async function executar(modo, fn) {
 export const salvarFoto = (petId, blob) => executar('readwrite', (l) => l.put(blob, petId))
 export const obterFoto = (petId) => executar('readonly', (l) => l.get(petId))
 export const removerFoto = (petId) => executar('readwrite', (l) => l.delete(petId))
+export const listarIdsFotos = () => executar('readonly', (l) => l.getAllKeys())
 
 // Reduz a imagem escolhida (lado maior = 480px) e converte para JPEG antes de guardar.
 export async function prepararFoto(arquivo) {

@@ -14,10 +14,6 @@
 .pet-avatar__img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .pet-avatar__pata { width: 62%; height: 62%; }
 
-/* Estado vazio */
-.vazio { text-align: center; max-width: 30rem; margin: var(--esp-5) auto; }
-.vazio__arte { width: 100%; max-width: 15rem; height: auto; }
-.vazio p { color: var(--cor-texto-secundario); }
 
 /* Seletor de animais */
 .seletor { margin-bottom: var(--esp-5); }
@@ -99,7 +95,6 @@
 .texto-editavel__topo { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3); margin-bottom: var(--esp-2); }
 .texto-editavel__topo h3 { margin: 0; }
 .texto-editavel__texto { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
-.texto-editavel__vazio { margin: 0 0 var(--esp-4); color: var(--cor-texto-secundario); font-style: italic; }
 
 /* Vacinas */
 .vacinas__lista { list-style: none; margin: 0 0 var(--esp-4); padding: 0; display: grid; gap: var(--esp-3); }
@@ -128,8 +123,6 @@
 .foto-campo__input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 .foto-campo__arquivo:focus-within { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
 
-/* Aviso sobre dados locais */
-.aviso-local { margin: var(--esp-5) 0 0; font-size: var(--texto-sm); color: var(--cor-texto-secundario); text-align: center; }
 
 /* No celular as quatro abas quebram em grade 2×2, sem rolagem escondida */
 @media (max-width: 47.99em) {
@@ -137,3 +130,12 @@
   .abas__aba { border-radius: var(--raio-sm); border: var(--borda-suave); white-space: normal; }
   .abas__aba[aria-selected='true'] { border: var(--borda); }
 }
+
+/* Backup */
+.backup { margin-top: var(--esp-6); padding: var(--esp-5) var(--esp-4); background: var(--cor-superficie-elevada); border: var(--borda-suave); border-radius: var(--raio-lg); }
+.backup h2 { font-size: var(--texto-lg); }
+.backup__arquivo { position: relative; }
+.backup__input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.backup__arquivo:focus-within { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
+.backup__ultimo { margin: var(--esp-4) 0 0; }
+.backup .aviso { margin: var(--esp-4) 0 0; }
