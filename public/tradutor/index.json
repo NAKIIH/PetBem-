@@ -1,0 +1,48 @@
+{
+  "versao": 1,
+  "aviso": "Um comportamento isolado não determina uma emoção ou doença. Observe o contexto e as mudanças em relação à rotina. Este guia não substitui avaliação veterinária. Dificuldade respiratória, colapso ou ausência de resposta exigem atendimento imediato. Para coelhos e porquinhos-da-índia, parar de comer exige avaliação rápida.",
+  "especies": [
+    {
+      "id": "cachorros",
+      "titulo": "Cachorros",
+      "arquivo": "/tradutor/dados/cachorros.json",
+      "quantidade": 10
+    },
+    {
+      "id": "gatos",
+      "titulo": "Gatos",
+      "arquivo": "/tradutor/dados/gatos.json",
+      "quantidade": 13
+    },
+    {
+      "id": "calopsitas",
+      "titulo": "Calopsitas",
+      "arquivo": "/tradutor/dados/calopsitas.json",
+      "quantidade": 12
+    },
+    {
+      "id": "hamsters",
+      "titulo": "Hamsters",
+      "arquivo": "/tradutor/dados/hamsters.json",
+      "quantidade": 12
+    },
+    {
+      "id": "coelhos",
+      "titulo": "Coelhos",
+      "arquivo": "/tradutor/dados/coelhos.json",
+      "quantidade": 12
+    },
+    {
+      "id": "porquinhos-da-india",
+      "titulo": "Porquinhos-da-índia",
+      "arquivo": "/tradutor/dados/porquinhos-da-india.json",
+      "quantidade": 12
+    },
+    {
+      "id": "mini-porcos",
+      "titulo": "Mini porcos",
+      "arquivo": "/tradutor/dados/mini-porcos.json",
+      "quantidade": 12
+    }
+  ]
+}

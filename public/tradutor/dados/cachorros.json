@@ -1,0 +1,122 @@
+{
+  "id": "cachorros",
+  "titulo": "Cachorros",
+  "fontes": [
+    "https://vcahospitals.com/know-your-pet/canine-communication",
+    "https://vcahospitals.com/know-your-pet/interpreting-tail-wags-in-dogs",
+    "https://vcahospitals.com/know-your-pet/fears-phobias-and-anxiety",
+    "https://vcahospitals.com/resources/lifestyle-dog/hazards-safety/hot-pets---not-cool---learn-how-to-prevent-heatstroke"
+  ],
+  "comportamentos": [
+    {
+      "id": "rabo-abanando",
+      "titulo": "Rabo abanando",
+      "imagem": "/tradutor/imagens/cachorros/rabo-abanando.webp",
+      "resumo": "Pode indicar animação ou tensão.",
+      "significado": "O movimento da cauda sinaliza ativação emocional; pode ocorrer em cumprimentos, brincadeiras ou situações de insegurança.",
+      "comoIdentificar": "Observe velocidade, altura da cauda e rigidez corporal.",
+      "oQueFazer": "Permita aproximação voluntária e observe o corpo inteiro.",
+      "oQueEvitar": "Presumir que todo cão que abana a cauda aceita carinho.",
+      "quandoProcurarVeterinario": "Se houver mudança persistente ou dor ao movimentar a cauda."
+    },
+    {
+      "id": "pose-de-brincadeira",
+      "titulo": "Pose de brincadeira",
+      "imagem": "/tradutor/imagens/cachorros/pose-de-brincadeira.webp",
+      "resumo": "Pode ser um convite para brincar.",
+      "significado": "A inclinação do corpo pode iniciar uma interação lúdica.",
+      "comoIdentificar": "Patas dianteiras baixas, traseira elevada, movimentos soltos.",
+      "oQueFazer": "Ofereça brinquedos adequados e pausas.",
+      "oQueEvitar": "Forçar brincadeiras ou estimular mordidas nas mãos.",
+      "quandoProcurarVeterinario": "Se houver dor, mancar ou intolerância ao exercício."
+    },
+    {
+      "id": "deitado",
+      "titulo": "Deitado",
+      "imagem": "/tradutor/imagens/cachorros/deitado.webp",
+      "resumo": "Pode indicar repouso e conforto.",
+      "significado": "Deitar é normal após atividades ou durante o descanso, mas também pode ocorrer por mal-estar.",
+      "comoIdentificar": "Corpo solto, respiração tranquila, resposta habitual ao ambiente.",
+      "oQueFazer": "Ofereça local confortável e respeite o sono.",
+      "oQueEvitar": "Acordar bruscamente ou forçar atividade.",
+      "quandoProcurarVeterinario": "Se houver apatia incomum, dor ou dificuldade para levantar."
+    },
+    {
+      "id": "sentado-e-atento",
+      "titulo": "Sentado e atento",
+      "imagem": "/tradutor/imagens/cachorros/sentado-e-atento.webp",
+      "resumo": "Pode indicar interesse no ambiente.",
+      "significado": "O cão pode estar acompanhando um som, pessoa ou atividade.",
+      "comoIdentificar": "Cabeça orientada ao estímulo e postura atenta.",
+      "oQueFazer": "Permita observar a distância confortável.",
+      "oQueEvitar": "Forçar aproximação ou ignorar sinais de tensão.",
+      "quandoProcurarVeterinario": "Se surgir alteração persistente de atenção ou resposta aos estímulos."
+    },
+    {
+      "id": "assustado",
+      "titulo": "Assustado",
+      "imagem": "/tradutor/imagens/cachorros/assustado.webp",
+      "resumo": "Pode indicar medo ou insegurança.",
+      "significado": "Ruídos, pessoas desconhecidas e experiências desagradáveis podem provocar retraimento.",
+      "comoIdentificar": "Corpo baixo, tremor, orelhas recuadas ou cauda recolhida.",
+      "oQueFazer": "Reduza estímulos e ofereça abrigo e distância.",
+      "oQueEvitar": "Punir, encurralar ou obrigar contato.",
+      "quandoProcurarVeterinario": "Se o medo for intenso, recorrente ou surgir repentinamente."
+    },
+    {
+      "id": "postura-defensiva",
+      "titulo": "Postura defensiva",
+      "imagem": "/tradutor/imagens/cachorros/postura-defensiva.webp",
+      "resumo": "É um aviso de que o cão precisa de espaço.",
+      "significado": "Rosnar ou mostrar dentes pode ocorrer diante de ameaça percebida, dor ou proteção de recursos.",
+      "comoIdentificar": "Rigidez, olhar fixo, rosnado ou dentes expostos.",
+      "oQueFazer": "Afaste pessoas e animais com calma, mantendo distância segura.",
+      "oQueEvitar": "Punir o rosnado, tocar ou confrontar o cão.",
+      "quandoProcurarVeterinario": "Se o comportamento for novo ou recorrente, procure avaliação veterinária e comportamental."
+    },
+    {
+      "id": "barriga-para-cima",
+      "titulo": "Barriga para cima",
+      "imagem": "/tradutor/imagens/cachorros/barriga-para-cima.webp",
+      "resumo": "Pode indicar relaxamento ou tentativa de evitar conflito.",
+      "significado": "Expor o ventre não é necessariamente um pedido de carinho; a postura pode acompanhar insegurança.",
+      "comoIdentificar": "Observe tensão, olhar desviado, cauda e liberdade de movimento.",
+      "oQueFazer": "Dê espaço e deixe o cão decidir se deseja contato.",
+      "oQueEvitar": "Tocar a barriga automaticamente ou imobilizar o animal.",
+      "quandoProcurarVeterinario": "Se houver medo persistente ou sinais de dor."
+    },
+    {
+      "id": "curioso",
+      "titulo": "Curioso",
+      "imagem": "/tradutor/imagens/cachorros/curioso.webp",
+      "resumo": "Pode indicar interesse por algo novo.",
+      "significado": "Inclinar a cabeça pode acompanhar atenção a sons ou movimentos.",
+      "comoIdentificar": "Cabeça inclinada brevemente e olhar orientado.",
+      "oQueFazer": "Permita exploração segura e voluntária.",
+      "oQueEvitar": "Expor a estímulos assustadores ou objetos perigosos.",
+      "quandoProcurarVeterinario": "Se a cabeça permanecer inclinada, sobretudo com desequilíbrio."
+    },
+    {
+      "id": "ofegante",
+      "titulo": "Ofegante",
+      "imagem": "/tradutor/imagens/cachorros/ofegante.webp",
+      "resumo": "Pode ocorrer por calor, atividade ou estresse.",
+      "significado": "A respiração acelerada com boca aberta ajuda na regulação térmica, mas também pode acompanhar dor ou doença.",
+      "comoIdentificar": "Língua exposta e respiração rápida; observe esforço e contexto.",
+      "oQueFazer": "Interrompa esforço, ofereça água e ambiente fresco.",
+      "oQueEvitar": "Forçar exercício, deixar em carro quente ou esperar diante de sofrimento respiratório.",
+      "quandoProcurarVeterinario": "Atendimento imediato se houver dificuldade respiratória, fraqueza, colapso ou suspeita de superaquecimento."
+    },
+    {
+      "id": "pouca-disposicao",
+      "titulo": "Pouca disposição",
+      "imagem": "/tradutor/imagens/cachorros/pouca-disposicao.webp",
+      "resumo": "Pode indicar cansaço, desconforto ou alteração de saúde.",
+      "significado": "Uma expressão abatida não comprova tristeza; mudanças de rotina, dor e doença também podem reduzir atividade.",
+      "comoIdentificar": "Menos interação, cabeça baixa, alterações de apetite ou sono.",
+      "oQueFazer": "Observe a rotina e registre mudanças.",
+      "oQueEvitar": "Forçar brincadeiras ou medicar por conta própria.",
+      "quandoProcurarVeterinario": "Se a alteração persistir ou vier com perda de apetite, dor ou outros sintomas."
+    }
+  ]
+}

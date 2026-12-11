@@ -1,0 +1,144 @@
+{
+  "id": "porquinhos-da-india",
+  "titulo": "Porquinhos-da-índia",
+  "fontes": [
+    "https://www.rspca.org.uk/whatwedo/latest/blogs/tenfactsaboutguineapigs",
+    "https://www.msdvetmanual.com/exotic-and-laboratory-animals/guinea-pigs/anatomy-physiology-and-behavior-of-guinea-pigs",
+    "https://www.msdvetmanual.com/all-other-pets/guinea-pigs/common-health-problems-of-guinea-pigs",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+  ],
+  "comportamentos": [
+    {
+      "id": "chamado-alto",
+      "titulo": "Chamado alto",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/chamado-alto.webp",
+      "resumo": "Pode indicar expectativa ou comunicação.",
+      "significado": "Chamados agudos podem ocorrer na antecipação de alimento ou busca de contato.",
+      "comoIdentificar": "Vocalização repetida e atenção ao ambiente.",
+      "oQueFazer": "Observe o contexto e mantenha rotina alimentar adequada.",
+      "oQueEvitar": "Oferecer petiscos a cada chamado ou ignorar sinais de dor.",
+      "quandoProcurarVeterinario": "Se o som for novo e vier com sofrimento ou alteração de apetite."
+    },
+    {
+      "id": "saltos-de-alegria",
+      "titulo": "Saltos de alegria",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/saltos-de-alegria.webp",
+      "resumo": "Podem acompanhar entusiasmo.",
+      "significado": "Pequenos saltos espontâneos podem ocorrer durante momentos de atividade.",
+      "comoIdentificar": "Saltos breves e retorno ao movimento habitual.",
+      "oQueFazer": "Ofereça espaço seguro para exploração.",
+      "oQueEvitar": "Provocar saltos com sustos.",
+      "quandoProcurarVeterinario": "Se os movimentos parecerem involuntários ou houver perda de equilíbrio."
+    },
+    {
+      "id": "ronronar-baixinho",
+      "titulo": "Ronronar baixinho",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/ronronar-baixinho.webp",
+      "resumo": "Pode acompanhar conforto ou comunicação.",
+      "significado": "Sons baixos variam conforme a situação e não indicam sempre relaxamento.",
+      "comoIdentificar": "Vocalização suave; observe corpo solto ou tenso.",
+      "oQueFazer": "Respeite a reação do animal ao contato.",
+      "oQueEvitar": "Insistir no carinho se ele tentar sair.",
+      "quandoProcurarVeterinario": "Se o som estiver associado à respiração difícil ou dor."
+    },
+    {
+      "id": "vibracao",
+      "titulo": "Vibração",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/vibracao.webp",
+      "resumo": "Pode acompanhar interação social ou tensão.",
+      "significado": "Vibrações e sons graves podem ocorrer em cortejo ou disputas.",
+      "comoIdentificar": "Som grave, movimento corporal e interação com outro animal.",
+      "oQueFazer": "Observe a convivência e garanta espaço e recursos.",
+      "oQueEvitar": "Forçar aproximação ou separar brigas com as mãos nuas.",
+      "quandoProcurarVeterinario": "Se houver ferimentos, conflitos recorrentes ou mal-estar."
+    },
+    {
+      "id": "ranger-os-dentes",
+      "titulo": "Ranger os dentes",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/ranger-os-dentes.webp",
+      "resumo": "Pode ser um aviso de desconforto.",
+      "significado": "Batidas rápidas dos dentes podem sinalizar irritação; ranger também pode ter relação com dor.",
+      "comoIdentificar": "Som dos dentes, rigidez ou afastamento.",
+      "oQueFazer": "Interrompa contato e dê espaço.",
+      "oQueEvitar": "Punir ou insistir em manuseio.",
+      "quandoProcurarVeterinario": "Se houver ranger persistente, salivação ou dificuldade de comer."
+    },
+    {
+      "id": "esconder-se",
+      "titulo": "Esconder-se",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/esconder-se.webp",
+      "resumo": "Pode indicar busca de abrigo.",
+      "significado": "Esconderijos são essenciais; uso excessivo comparado à rotina pode acompanhar medo ou doença.",
+      "comoIdentificar": "Entrada no abrigo e menor exploração.",
+      "oQueFazer": "Ofereça abrigos suficientes e ambiente tranquilo.",
+      "oQueEvitar": "Remover esconderijos ou retirar à força.",
+      "quandoProcurarVeterinario": "Se houver redução de apetite, fezes ou atividade."
+    },
+    {
+      "id": "ficar-parado",
+      "titulo": "Ficar parado",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/ficar-parado.webp",
+      "resumo": "Pode indicar vigilância ou medo.",
+      "significado": "A imobilidade breve pode ocorrer diante de novidade; apatia prolongada merece atenção.",
+      "comoIdentificar": "Corpo imóvel, olhos atentos ou postura encolhida.",
+      "oQueFazer": "Reduza estímulos e observe a resposta habitual.",
+      "oQueEvitar": "Assustar para fazê-lo reagir.",
+      "quandoProcurarVeterinario": "Se ficar muito quieto, fraco ou não comer, procure rapidamente atendimento."
+    },
+    {
+      "id": "cheirar-o-ambiente",
+      "titulo": "Cheirar o ambiente",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/cheirar-o-ambiente.webp",
+      "resumo": "É uma forma de exploração.",
+      "significado": "O animal utiliza o olfato para investigar alimentos, objetos e outros indivíduos.",
+      "comoIdentificar": "Focinho próximo a objetos e movimentos exploratórios.",
+      "oQueFazer": "Ofereça ambiente seguro e enriquecimento.",
+      "oQueEvitar": "Expor a produtos irritantes ou objetos tóxicos.",
+      "quandoProcurarVeterinario": "Se houver secreção nasal ou esforço respiratório."
+    },
+    {
+      "id": "levantar-a-cabeca",
+      "titulo": "Levantar a cabeça",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/levantar-a-cabeca.webp",
+      "resumo": "Pode ser um sinal para interromper contato.",
+      "significado": "Levantar ou afastar a cabeça durante carinho pode indicar que o animal deseja distância.",
+      "comoIdentificar": "Movimento de cabeça em resposta à aproximação.",
+      "oQueFazer": "Pare o carinho e permita afastamento.",
+      "oQueEvitar": "Segurar a cabeça ou insistir no toque.",
+      "quandoProcurarVeterinario": "Se houver sensibilidade, inclinação persistente ou dor."
+    },
+    {
+      "id": "deitar-relaxado",
+      "titulo": "Deitar relaxado",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/deitar-relaxado.webp",
+      "resumo": "Pode indicar conforto.",
+      "significado": "Repousar com o corpo solto pode ocorrer em ambiente seguro.",
+      "comoIdentificar": "Corpo apoiado e resposta habitual ao ambiente.",
+      "oQueFazer": "Respeite o descanso.",
+      "oQueEvitar": "Forçar interação ou acordar bruscamente.",
+      "quandoProcurarVeterinario": "Se estiver prostrado, sem comer ou com dificuldade respiratória."
+    },
+    {
+      "id": "seguir-o-companheiro",
+      "titulo": "Seguir o companheiro",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/seguir-o-companheiro.webp",
+      "resumo": "Pode indicar interação social.",
+      "significado": "A proximidade pode acompanhar exploração em grupo e convivência; também observe sinais de disputa.",
+      "comoIdentificar": "Deslocamento próximo e reação dos dois animais.",
+      "oQueFazer": "Garanta companhia compatível e recursos suficientes.",
+      "oQueEvitar": "Forçar convivência com animal incompatível.",
+      "quandoProcurarVeterinario": "Se houver perseguição intensa, feridas ou impedimento de alimentação."
+    },
+    {
+      "id": "grito-agudo",
+      "titulo": "Grito agudo",
+      "imagem": "/tradutor/imagens/porquinhos-da-india/grito-agudo.webp",
+      "resumo": "Pode indicar susto ou dor.",
+      "significado": "Um som intenso pode ocorrer diante de medo ou desconforto importante.",
+      "comoIdentificar": "Vocalização súbita e reação corporal.",
+      "oQueFazer": "Interrompa manuseio e observe possíveis causas sem forçar contato.",
+      "oQueEvitar": "Reproduzir o estímulo ou medicar por conta própria.",
+      "quandoProcurarVeterinario": "Procure atendimento prontamente se houver dor, lesão ou gritos repetidos."
+    }
+  ]
+}

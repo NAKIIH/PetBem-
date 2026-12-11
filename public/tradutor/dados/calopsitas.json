@@ -1,0 +1,143 @@
+{
+  "id": "calopsitas",
+  "titulo": "Calopsitas",
+  "fontes": [
+    "https://lafeber.com/vet/reading-bird-body-language/",
+    "https://lafeber.com/pet-birds/species/cockatiel/",
+    "https://vcahospitals.com/central-expressway/know-your-pet/recognizing-the-signs-of-illness-in-pet-birds"
+  ],
+  "comportamentos": [
+    {
+      "id": "crista-levantada",
+      "titulo": "Crista levantada",
+      "imagem": "/tradutor/imagens/calopsitas/crista-levantada.webp",
+      "resumo": "Pode indicar atenção ou susto.",
+      "significado": "A crista erguida pode acompanhar interesse por novidade ou reação a estímulo inesperado.",
+      "comoIdentificar": "Penas da crista elevadas e olhar atento.",
+      "oQueFazer": "Observe à distância e reduza estímulos se houver tensão.",
+      "oQueEvitar": "Aproximar-se bruscamente.",
+      "quandoProcurarVeterinario": "Se houver agitação persistente ou outros sinais de doença."
+    },
+    {
+      "id": "crista-abaixada",
+      "titulo": "Crista abaixada",
+      "imagem": "/tradutor/imagens/calopsitas/crista-abaixada.webp",
+      "resumo": "Pode indicar desconforto quando há tensão.",
+      "significado": "A posição baixa da crista deve ser interpretada junto à postura e à atividade da ave.",
+      "comoIdentificar": "Crista rente à cabeça, corpo tenso ou tentativa de afastamento.",
+      "oQueFazer": "Dê espaço e permita que a ave se acalme.",
+      "oQueEvitar": "Forçar carinho ou manuseio.",
+      "quandoProcurarVeterinario": "Se houver mudança persistente de comportamento."
+    },
+    {
+      "id": "crista-relaxada",
+      "titulo": "Crista relaxada",
+      "imagem": "/tradutor/imagens/calopsitas/crista-relaxada.webp",
+      "resumo": "Pode acompanhar tranquilidade.",
+      "significado": "Uma crista suavemente inclinada, sem rigidez corporal, pode ocorrer durante repouso.",
+      "comoIdentificar": "Postura estável, atividade habitual e crista suavemente recuada.",
+      "oQueFazer": "Mantenha ambiente calmo.",
+      "oQueEvitar": "Interromper descanso ou presumir que aceita toque.",
+      "quandoProcurarVeterinario": "Se ficar imóvel por tempo incomum ou apresentar sinais de doença."
+    },
+    {
+      "id": "assobiar-e-cantar",
+      "titulo": "Assobiar e cantar",
+      "imagem": "/tradutor/imagens/calopsitas/assobiar-e-cantar.webp",
+      "resumo": "É uma forma de comunicação.",
+      "significado": "Vocalizações podem acompanhar interação social, interesse e atividade cotidiana.",
+      "comoIdentificar": "Sons repetidos ou melodiosos, postura ativa.",
+      "oQueFazer": "Interaja suavemente e respeite pausas.",
+      "oQueEvitar": "Gritar para estimular respostas ou punir vocalizações.",
+      "quandoProcurarVeterinario": "Se houver perda súbita da voz ou alteração respiratória."
+    },
+    {
+      "id": "abrir-o-bico",
+      "titulo": "Abrir o bico",
+      "imagem": "/tradutor/imagens/calopsitas/abrir-o-bico.webp",
+      "resumo": "Pode acompanhar defesa, vocalização ou calor.",
+      "significado": "Abrir o bico isoladamente não define o significado; um silvo com tensão pode ser aviso defensivo.",
+      "comoIdentificar": "Observe sons, postura, temperatura e esforço respiratório.",
+      "oQueFazer": "Dê espaço e observe se a respiração está normal.",
+      "oQueEvitar": "Forçar contato ou ignorar respiração difícil.",
+      "quandoProcurarVeterinario": "Atendimento imediato se respirar de bico aberto em repouso com esforço."
+    },
+    {
+      "id": "pedir-carinho",
+      "titulo": "Pedir carinho",
+      "imagem": "/tradutor/imagens/calopsitas/pedir-carinho.webp",
+      "resumo": "Pode indicar busca voluntária de contato.",
+      "significado": "Abaixar a cabeça perto do tutor pode acompanhar solicitação de coçar a cabeça.",
+      "comoIdentificar": "Aproximação espontânea e cabeça baixa sem tensão.",
+      "oQueFazer": "Se aceitar, faça carinho suave na cabeça e pescoço.",
+      "oQueEvitar": "Forçar contato ou acariciar costas e região sob as asas.",
+      "quandoProcurarVeterinario": "Se houver sensibilidade incomum ou lesões."
+    },
+    {
+      "id": "limpar-as-penas",
+      "titulo": "Limpar as penas",
+      "imagem": "/tradutor/imagens/calopsitas/limpar-as-penas.webp",
+      "resumo": "É parte do autocuidado.",
+      "significado": "A ave usa o bico para organizar a plumagem.",
+      "comoIdentificar": "Bico passando pelas penas em movimentos repetidos.",
+      "oQueFazer": "Ofereça ambiente limpo e tranquilo.",
+      "oQueEvitar": "Interromper continuamente ou aplicar produtos nas penas.",
+      "quandoProcurarVeterinario": "Se arrancar penas, ferir a pele ou mudar muito a frequência."
+    },
+    {
+      "id": "descansar-em-uma-pata",
+      "titulo": "Descansar em uma pata",
+      "imagem": "/tradutor/imagens/calopsitas/descansar-em-uma-pata.webp",
+      "resumo": "Pode ser uma postura normal de repouso.",
+      "significado": "Recolher uma pata enquanto repousa pode ocorrer em aves confortáveis.",
+      "comoIdentificar": "Equilíbrio estável sobre a outra pata.",
+      "oQueFazer": "Ofereça poleiros seguros e adequados.",
+      "oQueEvitar": "Forçar a ave a se movimentar durante o descanso.",
+      "quandoProcurarVeterinario": "Se evitar sempre apoiar a mesma pata ou houver inchaço e dor."
+    },
+    {
+      "id": "esticar-as-asas",
+      "titulo": "Esticar as asas",
+      "imagem": "/tradutor/imagens/calopsitas/esticar-as-asas.webp",
+      "resumo": "Pode ser um alongamento natural.",
+      "significado": "A extensão das asas pode ocorrer após repouso ou durante atividade.",
+      "comoIdentificar": "Abertura breve e controlada, seguida de postura habitual.",
+      "oQueFazer": "Garanta espaço seguro para movimento.",
+      "oQueEvitar": "Segurar asas ou impedir o movimento.",
+      "quandoProcurarVeterinario": "Se houver asa caída, assimetria ou dificuldade para voar."
+    },
+    {
+      "id": "ranger-o-bico",
+      "titulo": "Ranger o bico",
+      "imagem": "/tradutor/imagens/calopsitas/ranger-o-bico.webp",
+      "resumo": "Pode acompanhar repouso.",
+      "significado": "Ruídos suaves do bico podem ocorrer quando a calopsita está tranquila, inclusive antes do sono.",
+      "comoIdentificar": "Movimentos pequenos do bico e postura pouco tensa.",
+      "oQueFazer": "Permita descanso.",
+      "oQueEvitar": "Forçar alimentação ou confundir com dificuldade respiratória.",
+      "quandoProcurarVeterinario": "Se o som mudar ou vier com dificuldade de comer ou respirar."
+    },
+    {
+      "id": "explorar-brinquedos",
+      "titulo": "Explorar brinquedos",
+      "imagem": "/tradutor/imagens/calopsitas/explorar-brinquedos.webp",
+      "resumo": "Pode indicar interesse e atividade.",
+      "significado": "Investigar objetos com o bico faz parte da exploração.",
+      "comoIdentificar": "Aproximação, manipulação e movimentos ativos.",
+      "oQueFazer": "Ofereça brinquedos próprios para aves e inspecione desgaste.",
+      "oQueEvitar": "Oferecer peças pequenas perigosas, fios soltos ou materiais tóxicos.",
+      "quandoProcurarVeterinario": "Se ingerir objeto ou apresentar ferimentos."
+    },
+    {
+      "id": "penas-arrepiadas",
+      "titulo": "Penas arrepiadas",
+      "imagem": "/tradutor/imagens/calopsitas/penas-arrepiadas.webp",
+      "resumo": "Podem acompanhar repouso, frio ou doença.",
+      "significado": "Arrepiar brevemente as penas pode ser normal; permanecer assim com inatividade merece atenção.",
+      "comoIdentificar": "Observe duração, apetite, fezes e atividade.",
+      "oQueFazer": "Mantenha ambiente tranquilo e procure orientação se persistir.",
+      "oQueEvitar": "Presumir que é apenas frio ou medicar por conta própria.",
+      "quandoProcurarVeterinario": "Procure veterinário de aves prontamente se persistir com apatia; dificuldade respiratória é emergência."
+    }
+  ]
+}

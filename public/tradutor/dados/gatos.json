@@ -1,0 +1,167 @@
+{
+  "id": "gatos",
+  "titulo": "Gatos",
+  "fontes": [
+    "https://www.cats.org.uk/help-and-advice/cat-behaviour/cat-body-language",
+    "https://www.cats.org.uk/cats-blog/why-do-cats-arch-their-back",
+    "https://vcahospitals.com/know-your-pet/fears-phobias-and-anxiety"
+  ],
+  "comportamentos": [
+    {
+      "id": "expressoes-faciais-olhos-semicerrados",
+      "titulo": "Olhos semicerrados",
+      "imagem": "/tradutor/imagens/gatos/expressoes-faciais-olhos-semicerrados.webp",
+      "grupo": "expressões faciais",
+      "resumo": "Pode indicar tranquilidade.",
+      "significado": "Em situação confortável, olhos parcialmente fechados podem acompanhar repouso; também podem indicar desconforto ocular.",
+      "comoIdentificar": "Observe pálpebras, orelhas e tensão facial.",
+      "oQueFazer": "Respeite o espaço e observe os dois olhos.",
+      "oQueEvitar": "Interpretar todo olho fechado como felicidade.",
+      "quandoProcurarVeterinario": "Se fechar um olho persistentemente, houver secreção ou dor."
+    },
+    {
+      "id": "expressoes-faciais-incomodado",
+      "titulo": "Incomodado",
+      "imagem": "/tradutor/imagens/gatos/expressoes-faciais-incomodado.webp",
+      "grupo": "expressões faciais",
+      "resumo": "Pode indicar necessidade de espaço.",
+      "significado": "A expressão pode surgir durante contato indesejado ou diante de estímulos desagradáveis.",
+      "comoIdentificar": "Orelhas laterais, tensão facial e bigodes alterados.",
+      "oQueFazer": "Interrompa o contato e deixe uma saída livre.",
+      "oQueEvitar": "Insistir em carinho ou segurar o gato.",
+      "quandoProcurarVeterinario": "Se a irritabilidade surgir de repente ou persistir."
+    },
+    {
+      "id": "expressoes-faciais-assustado",
+      "titulo": "Assustado",
+      "imagem": "/tradutor/imagens/gatos/expressoes-faciais-assustado.webp",
+      "grupo": "expressões faciais",
+      "resumo": "Pode indicar medo ou alerta intenso.",
+      "significado": "Estímulos inesperados podem alterar a expressão e a postura.",
+      "comoIdentificar": "Olhos abertos, orelhas achatadas e corpo tenso.",
+      "oQueFazer": "Reduza ruídos e permita esconderijo.",
+      "oQueEvitar": "Encurralar ou tentar pegar à força.",
+      "quandoProcurarVeterinario": "Se houver medo intenso ou mudanças súbitas recorrentes."
+    },
+    {
+      "id": "expressoes-faciais-atento",
+      "titulo": "Atento",
+      "imagem": "/tradutor/imagens/gatos/expressoes-faciais-atento.webp",
+      "grupo": "expressões faciais",
+      "resumo": "Pode indicar interesse ou vigilância.",
+      "significado": "O gato pode estar acompanhando um objeto, som ou movimento.",
+      "comoIdentificar": "Olhar direcionado e orelhas orientadas ao estímulo.",
+      "oQueFazer": "Ofereça interação segura se ele demonstrar interesse.",
+      "oQueEvitar": "Usar mãos como brinquedo ou provocar sustos.",
+      "quandoProcurarVeterinario": "Se houver alteração anormal de visão, equilíbrio ou atenção."
+    },
+    {
+      "id": "expressoes-faciais-satisfeito",
+      "titulo": "Satisfeito",
+      "imagem": "/tradutor/imagens/gatos/expressoes-faciais-satisfeito.webp",
+      "grupo": "expressões faciais",
+      "resumo": "Pode acompanhar conforto.",
+      "significado": "Uma expressão suave durante repouso pode ser compatível com bem-estar, sem comprovar emoção isoladamente.",
+      "comoIdentificar": "Face sem tensão, orelhas em posição natural.",
+      "oQueFazer": "Permita descanso e contato voluntário.",
+      "oQueEvitar": "Interromper descanso ou presumir aceitação de carinho.",
+      "quandoProcurarVeterinario": "Se houver apatia, dor ocular ou mudança habitual."
+    },
+    {
+      "id": "posturas-corporais-amigavel",
+      "titulo": "Amigável",
+      "imagem": "/tradutor/imagens/gatos/posturas-corporais-amigavel.webp",
+      "grupo": "posturas corporais",
+      "resumo": "Pode indicar abertura à interação.",
+      "significado": "A aproximação com corpo solto e cauda erguida pode acompanhar cumprimentos.",
+      "comoIdentificar": "Caminhada tranquila, cauda alta e aproximação espontânea.",
+      "oQueFazer": "Deixe o gato se aproximar e escolher o contato.",
+      "oQueEvitar": "Agarrar ou tocar a barriga sem observar a reação.",
+      "quandoProcurarVeterinario": "Se houver mudança repentina na sociabilidade."
+    },
+    {
+      "id": "posturas-corporais-inseguro",
+      "titulo": "Inseguro",
+      "imagem": "/tradutor/imagens/gatos/posturas-corporais-inseguro.webp",
+      "grupo": "posturas corporais",
+      "resumo": "Pode indicar cautela ou ansiedade.",
+      "significado": "Ambientes novos e pessoas desconhecidas podem provocar retraimento.",
+      "comoIdentificar": "Corpo baixo e cauda próxima ao chão.",
+      "oQueFazer": "Ofereça esconderijo e tempo para adaptação.",
+      "oQueEvitar": "Forçar exploração ou aproximação.",
+      "quandoProcurarVeterinario": "Se o retraimento persistir ou interferir na alimentação."
+    },
+    {
+      "id": "posturas-corporais-relaxado",
+      "titulo": "Relaxado",
+      "imagem": "/tradutor/imagens/gatos/posturas-corporais-relaxado.webp",
+      "grupo": "posturas corporais",
+      "resumo": "Pode indicar repouso confortável.",
+      "significado": "O gato pode descansar com musculatura pouco tensa em ambiente familiar.",
+      "comoIdentificar": "Corpo apoiado, cauda quieta, orelhas neutras.",
+      "oQueFazer": "Garanta local tranquilo e confortável.",
+      "oQueEvitar": "Perturbar o sono.",
+      "quandoProcurarVeterinario": "Se houver dificuldade para levantar ou apatia incomum."
+    },
+    {
+      "id": "posturas-corporais-incomodado",
+      "titulo": "Incomodado",
+      "imagem": "/tradutor/imagens/gatos/posturas-corporais-incomodado.webp",
+      "grupo": "posturas corporais",
+      "resumo": "Pode indicar irritação ou excesso de estímulos.",
+      "significado": "Carinho prolongado ou interação indesejada podem gerar tensão.",
+      "comoIdentificar": "Cauda agitada, corpo rígido, orelhas recuadas.",
+      "oQueFazer": "Pare o contato e permita afastamento.",
+      "oQueEvitar": "Continuar acariciando apesar dos avisos.",
+      "quandoProcurarVeterinario": "Se houver sensibilidade ao toque ou irritação frequente."
+    },
+    {
+      "id": "posturas-corporais-sentado-tranquilo",
+      "titulo": "Sentado tranquilo",
+      "imagem": "/tradutor/imagens/gatos/posturas-corporais-sentado-tranquilo.webp",
+      "grupo": "posturas corporais",
+      "resumo": "Pode indicar repouso ou observação calma.",
+      "significado": "Sentar com corpo solto pode acompanhar momentos sem ameaça percebida.",
+      "comoIdentificar": "Cauda apoiada, musculatura relaxada.",
+      "oQueFazer": "Respeite a escolha de permanecer no local.",
+      "oQueEvitar": "Forçar colo ou manipulação.",
+      "quandoProcurarVeterinario": "Se a postura se tornar encurvada e persistente, com mal-estar."
+    },
+    {
+      "id": "posturas-corporais-postura-defensiva",
+      "titulo": "Postura defensiva",
+      "imagem": "/tradutor/imagens/gatos/posturas-corporais-postura-defensiva.webp",
+      "grupo": "posturas corporais",
+      "resumo": "Pode indicar ameaça percebida.",
+      "significado": "Arquear o dorso e eriçar os pelos pode aumentar a aparência corporal diante de perigo.",
+      "comoIdentificar": "Dorso arqueado, pelos eriçados, orelhas achatadas.",
+      "oQueFazer": "Mantenha distância e retire estímulos com segurança.",
+      "oQueEvitar": "Confrontar, punir ou pegar no colo.",
+      "quandoProcurarVeterinario": "Se a reação for repentina ou recorrente, especialmente com dor."
+    },
+    {
+      "id": "posturas-corporais-com-medo",
+      "titulo": "Com medo",
+      "imagem": "/tradutor/imagens/gatos/posturas-corporais-com-medo.webp",
+      "grupo": "posturas corporais",
+      "resumo": "Pode indicar tentativa de proteção.",
+      "significado": "O gato pode se abaixar para evitar contato ou ameaça.",
+      "comoIdentificar": "Corpo comprimido, cauda recolhida e orelhas para trás.",
+      "oQueFazer": "Disponibilize rotas de fuga e esconderijos.",
+      "oQueEvitar": "Bloquear a saída ou perseguir.",
+      "quandoProcurarVeterinario": "Se o medo persistir ou impedir alimentação e uso da caixa."
+    },
+    {
+      "id": "posturas-corporais-brincalhao",
+      "titulo": "Brincalhão",
+      "imagem": "/tradutor/imagens/gatos/posturas-corporais-brincalhao.webp",
+      "grupo": "posturas corporais",
+      "resumo": "Pode indicar preparação para brincar ou perseguir.",
+      "significado": "A postura de espreita pode preceder uma brincadeira de caça; observe o contexto.",
+      "comoIdentificar": "Parte dianteira baixa, atenção ao alvo, traseira elevada.",
+      "oQueFazer": "Use brinquedos próprios e permita pausas.",
+      "oQueEvitar": "Estimular ataques a mãos ou pés.",
+      "quandoProcurarVeterinario": "Se houver dor, dificuldade de movimento ou alteração abrupta."
+    }
+  ]
+}

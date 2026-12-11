@@ -1,0 +1,143 @@
+{
+  "id": "hamsters",
+  "titulo": "Hamsters",
+  "fontes": [
+    "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/hamsters/behaviour",
+    "https://nextgen.rspca.org.uk/animal-care/hamster-advice",
+    "https://www.msdvetmanual.com/pt/multimedia/table/como-saber-se-o-seu-hamster-est%C3%A1-doente"
+  ],
+  "comportamentos": [
+    {
+      "id": "orelhas-para-frente",
+      "titulo": "Orelhas para frente",
+      "imagem": "/tradutor/imagens/hamsters/orelhas-para-frente.webp",
+      "resumo": "Pode indicar atenção.",
+      "significado": "O hamster pode orientar as orelhas ao ambiente durante exploração.",
+      "comoIdentificar": "Orelhas visíveis, olhar atento e movimentos habituais.",
+      "oQueFazer": "Permita explorar com segurança.",
+      "oQueEvitar": "Assustar ou acordar para testar a reação.",
+      "quandoProcurarVeterinario": "Se houver secreção, dor ou alteração persistente."
+    },
+    {
+      "id": "orelhas-para-tras",
+      "titulo": "Orelhas para trás",
+      "imagem": "/tradutor/imagens/hamsters/orelhas-para-tras.webp",
+      "resumo": "Pode acompanhar tensão ou repouso.",
+      "significado": "A posição das orelhas depende da postura e do momento de atividade.",
+      "comoIdentificar": "Observe corpo baixo, fuga ou rigidez.",
+      "oQueFazer": "Reduza estímulos se houver sinais de medo.",
+      "oQueEvitar": "Forçar manuseio.",
+      "quandoProcurarVeterinario": "Se houver mudança persistente ou sinais de dor."
+    },
+    {
+      "id": "roer-as-grades",
+      "titulo": "Roer as grades",
+      "imagem": "/tradutor/imagens/hamsters/roer-as-grades.webp",
+      "resumo": "Pode indicar necessidade de rever o ambiente.",
+      "significado": "Roer é natural, mas roer grades repetidamente pode acompanhar frustração ou exploração inadequadamente atendida.",
+      "comoIdentificar": "Mordidas repetidas nas barras.",
+      "oQueFazer": "Revise espaço, substrato, abrigo e objetos próprios para roer.",
+      "oQueEvitar": "Punir ou aplicar substâncias nas grades.",
+      "quandoProcurarVeterinario": "Se houver dentes quebrados, feridas ou repetição persistente."
+    },
+    {
+      "id": "esconder-se",
+      "titulo": "Esconder-se",
+      "imagem": "/tradutor/imagens/hamsters/esconder-se.webp",
+      "resumo": "É natural e pode indicar busca de segurança.",
+      "significado": "Hamsters usam abrigos para repousar e podem se recolher diante de estímulos.",
+      "comoIdentificar": "Entrada no abrigo e permanência variável.",
+      "oQueFazer": "Ofereça esconderijos e respeite o ciclo de sono.",
+      "oQueEvitar": "Retirar à força ou destruir o ninho desnecessariamente.",
+      "quandoProcurarVeterinario": "Se ficar escondido de forma incomum e reduzir alimentação."
+    },
+    {
+      "id": "mexer-o-focinho",
+      "titulo": "Mexer o focinho",
+      "imagem": "/tradutor/imagens/hamsters/mexer-o-focinho.webp",
+      "resumo": "Pode indicar investigação de odores.",
+      "significado": "O olfato ajuda o hamster a explorar o ambiente.",
+      "comoIdentificar": "Movimentos do nariz e aproximação de objetos.",
+      "oQueFazer": "Permita explorar itens seguros.",
+      "oQueEvitar": "Oferecer perfumes, fumaça ou produtos irritantes.",
+      "quandoProcurarVeterinario": "Se houver secreção ou dificuldade para respirar."
+    },
+    {
+      "id": "correr-na-roda",
+      "titulo": "Correr na roda",
+      "imagem": "/tradutor/imagens/hamsters/correr-na-roda.webp",
+      "resumo": "É uma forma de atividade física.",
+      "significado": "A roda permite movimento voluntário, principalmente nos períodos ativos.",
+      "comoIdentificar": "Corrida com postura natural e sem dificuldade.",
+      "oQueFazer": "Use roda de superfície sólida e tamanho adequado.",
+      "oQueEvitar": "Usar roda pequena que arqueie o dorso ou forçar corrida.",
+      "quandoProcurarVeterinario": "Se houver feridas nas patas, mancar ou atividade compulsiva preocupante."
+    },
+    {
+      "id": "barriga-para-cima",
+      "titulo": "Barriga para cima",
+      "imagem": "/tradutor/imagens/hamsters/barriga-para-cima.webp",
+      "resumo": "Pode ocorrer em repouso ou defesa.",
+      "significado": "Deitar de costas não comprova confiança; pode acompanhar reação defensiva quando há ameaça.",
+      "comoIdentificar": "Observe tensão, vocalização e contexto.",
+      "oQueFazer": "Deixe o animal mudar de posição sozinho.",
+      "oQueEvitar": "Virar de costas ou imobilizar para brincar.",
+      "quandoProcurarVeterinario": "Se não conseguir se levantar ou apresentar fraqueza."
+    },
+    {
+      "id": "postura-defensiva",
+      "titulo": "Postura defensiva",
+      "imagem": "/tradutor/imagens/hamsters/postura-defensiva.webp",
+      "resumo": "Pode indicar medo ou necessidade de distância.",
+      "significado": "Ameaças percebidas e manuseio indesejado podem provocar reação defensiva.",
+      "comoIdentificar": "Boca aberta, tensão, tentativa de mordida.",
+      "oQueFazer": "Interrompa contato e dê abrigo.",
+      "oQueEvitar": "Punir, agarrar ou insistir em pegar.",
+      "quandoProcurarVeterinario": "Se houver reação nova, recorrente ou suspeita de dor."
+    },
+    {
+      "id": "dormir-enrolado",
+      "titulo": "Dormir enrolado",
+      "imagem": "/tradutor/imagens/hamsters/dormir-enrolado.webp",
+      "resumo": "Pode ser uma postura de repouso.",
+      "significado": "Hamsters costumam dormir em ninhos durante parte do dia.",
+      "comoIdentificar": "Corpo enrolado e respiração habitual.",
+      "oQueFazer": "Mantenha ninho seguro e respeite o sono.",
+      "oQueEvitar": "Acordar repetidamente ou expor a frio intenso.",
+      "quandoProcurarVeterinario": "Se estiver frio, muito imóvel ou não responder normalmente, procure atendimento urgente."
+    },
+    {
+      "id": "limpar-o-rosto",
+      "titulo": "Limpar o rosto",
+      "imagem": "/tradutor/imagens/hamsters/limpar-o-rosto.webp",
+      "resumo": "Faz parte da higiene natural.",
+      "significado": "O hamster usa as patas para limpar focinho e pelagem.",
+      "comoIdentificar": "Movimentos repetidos das patas junto ao rosto.",
+      "oQueFazer": "Mantenha ambiente limpo e adequado.",
+      "oQueEvitar": "Dar banho com água ou produtos sem orientação.",
+      "quandoProcurarVeterinario": "Se houver limpeza excessiva, feridas ou queda de pelo."
+    },
+    {
+      "id": "ficar-em-duas-patas",
+      "titulo": "Ficar em duas patas",
+      "imagem": "/tradutor/imagens/hamsters/ficar-em-duas-patas.webp",
+      "resumo": "Pode indicar exploração ou vigilância.",
+      "significado": "Erguer-se permite investigar estímulos acima do nível do chão.",
+      "comoIdentificar": "Apoio nas patas traseiras e focinho elevado.",
+      "oQueFazer": "Ofereça espaço e objetos seguros para explorar.",
+      "oQueEvitar": "Assustar ou provocar quedas.",
+      "quandoProcurarVeterinario": "Se houver dificuldade de equilíbrio ou apoio."
+    },
+    {
+      "id": "comer",
+      "titulo": "Comer",
+      "imagem": "/tradutor/imagens/hamsters/comer.webp",
+      "resumo": "É parte da rotina alimentar.",
+      "significado": "O hamster pode comer ou guardar alimento nas bolsas das bochechas; quantidade visível não comprova saúde.",
+      "comoIdentificar": "Manipulação do alimento e armazenamento.",
+      "oQueFazer": "Ofereça dieta adequada e observe peso e consumo.",
+      "oQueEvitar": "Exagerar em petiscos ou presumir que alimento guardado foi consumido.",
+      "quandoProcurarVeterinario": "Se parar de comer, perder peso ou apresentar bochecha inchada persistentemente."
+    }
+  ]
+}

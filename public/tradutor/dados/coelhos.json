@@ -1,0 +1,142 @@
+{
+  "id": "coelhos",
+  "titulo": "Coelhos",
+  "fontes": [
+    "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/behaviour",
+    "https://www.msdvetmanual.com/multimedia/table/signs-of-illness-in-rabbits"
+  ],
+  "comportamentos": [
+    {
+      "id": "orelhas-para-cima",
+      "titulo": "Orelhas para cima",
+      "imagem": "/tradutor/imagens/coelhos/orelhas-para-cima.webp",
+      "resumo": "Pode indicar atenção.",
+      "significado": "Coelhos de orelhas eretas orientam as orelhas a estímulos; a postura deve ser lida junto ao corpo.",
+      "comoIdentificar": "Orelhas erguidas e atenção direcionada.",
+      "oQueFazer": "Permita observação segura.",
+      "oQueEvitar": "Provocar ruídos para testar a reação.",
+      "quandoProcurarVeterinario": "Se houver alteração auditiva, secreção ou dor."
+    },
+    {
+      "id": "orelhas-para-tras",
+      "titulo": "Orelhas para trás",
+      "imagem": "/tradutor/imagens/coelhos/orelhas-para-tras.webp",
+      "resumo": "Pode acompanhar medo, tensão ou repouso.",
+      "significado": "A posição das orelhas isoladamente é ambígua e varia conforme a anatomia.",
+      "comoIdentificar": "Observe rigidez, corpo baixo e tentativa de fuga.",
+      "oQueFazer": "Dê espaço se houver tensão.",
+      "oQueEvitar": "Puxar orelhas ou forçar colo.",
+      "quandoProcurarVeterinario": "Se houver dor ou mudança persistente."
+    },
+    {
+      "id": "pulando-e-correndo",
+      "titulo": "Pulando e correndo",
+      "imagem": "/tradutor/imagens/coelhos/pulando-e-correndo.webp",
+      "resumo": "Pode indicar atividade e entusiasmo.",
+      "significado": "Saltos espontâneos com mudanças de direção podem acompanhar brincadeiras; fuga também envolve corrida.",
+      "comoIdentificar": "Movimentos soltos ou corrida de afastamento, conforme o contexto.",
+      "oQueFazer": "Ofereça espaço seguro e piso firme.",
+      "oQueEvitar": "Perseguir ou incentivar saltos perigosos.",
+      "quandoProcurarVeterinario": "Se houver quedas, mancar ou perda de equilíbrio."
+    },
+    {
+      "id": "deitado-de-lado",
+      "titulo": "Deitado de lado",
+      "imagem": "/tradutor/imagens/coelhos/deitado-de-lado.webp",
+      "resumo": "Pode indicar repouso confortável.",
+      "significado": "Deitar lateralmente pode ocorrer em ambiente seguro; avalie se o animal responde normalmente.",
+      "comoIdentificar": "Corpo solto e respiração sem esforço.",
+      "oQueFazer": "Respeite descanso.",
+      "oQueEvitar": "Virar o coelho de costas ou assustá-lo.",
+      "quandoProcurarVeterinario": "Se não responder, estiver fraco ou respirar com dificuldade, procure atendimento imediato."
+    },
+    {
+      "id": "mexer-o-nariz",
+      "titulo": "Mexer o nariz",
+      "imagem": "/tradutor/imagens/coelhos/mexer-o-nariz.webp",
+      "resumo": "Pode indicar exploração.",
+      "significado": "Movimentos do nariz acompanham a percepção de odores e a vigilância.",
+      "comoIdentificar": "Focinho em movimento sem esforço respiratório.",
+      "oQueFazer": "Permita exploração em local seguro.",
+      "oQueEvitar": "Expor a fumaça, perfumes fortes ou poeira.",
+      "quandoProcurarVeterinario": "Se houver secreção nasal ou dificuldade respiratória."
+    },
+    {
+      "id": "balancar-o-corpo",
+      "titulo": "Balançar o corpo",
+      "imagem": "/tradutor/imagens/coelhos/balancar-o-corpo.webp",
+      "resumo": "Pode acompanhar movimento ou excitação.",
+      "significado": "O significado depende da frequência e do tipo de movimento; não equivale automaticamente a alegria.",
+      "comoIdentificar": "Observe se é salto breve, sacudida ou tremor repetitivo.",
+      "oQueFazer": "Observe o contexto e registre se incomum.",
+      "oQueEvitar": "Provocar o movimento ou ignorar tremores persistentes.",
+      "quandoProcurarVeterinario": "Se houver tremor contínuo, perda de equilíbrio ou fraqueza."
+    },
+    {
+      "id": "cavar-o-chao",
+      "titulo": "Cavar o chão",
+      "imagem": "/tradutor/imagens/coelhos/cavar-o-chao.webp",
+      "resumo": "É um comportamento natural de exploração.",
+      "significado": "Cavar pode fazer parte da busca por abrigo e atividade cotidiana.",
+      "comoIdentificar": "Patas dianteiras remexendo substrato.",
+      "oQueFazer": "Ofereça caixa de escavação com material seguro.",
+      "oQueEvitar": "Punir o comportamento ou oferecer material tóxico.",
+      "quandoProcurarVeterinario": "Se houver lesão nas patas ou repetição associada a sofrimento."
+    },
+    {
+      "id": "bater-o-pe",
+      "titulo": "Bater o pé",
+      "imagem": "/tradutor/imagens/coelhos/bater-o-pe.webp",
+      "resumo": "Pode indicar alerta ou medo.",
+      "significado": "Batidas da pata traseira podem comunicar perigo percebido.",
+      "comoIdentificar": "Pata traseira batendo no chão, postura vigilante.",
+      "oQueFazer": "Identifique possíveis estímulos e dê abrigo.",
+      "oQueEvitar": "Punir ou assustar para reproduzir o sinal.",
+      "quandoProcurarVeterinario": "Se ocorrer persistentemente sem causa aparente ou com dor."
+    },
+    {
+      "id": "ranger-suave-dos-dentes",
+      "titulo": "Ranger suave dos dentes",
+      "imagem": "/tradutor/imagens/coelhos/ranger-suave-dos-dentes.webp",
+      "resumo": "Pode acompanhar conforto.",
+      "significado": "Movimentos suaves dos dentes podem ocorrer em repouso; ranger forte com tensão pode indicar dor.",
+      "comoIdentificar": "Som discreto e corpo relaxado, ou som intenso com postura encurvada.",
+      "oQueFazer": "Observe alimentação, fezes e postura.",
+      "oQueEvitar": "Confundir ranger intenso com conforto.",
+      "quandoProcurarVeterinario": "Procure rapidamente se houver ranger forte, apatia ou redução de alimentação."
+    },
+    {
+      "id": "grunhir",
+      "titulo": "Grunhir",
+      "imagem": "/tradutor/imagens/coelhos/grunhir.webp",
+      "resumo": "Pode indicar desconforto ou defesa.",
+      "significado": "Vocalização pode ocorrer quando o coelho se sente ameaçado ou protege seu espaço.",
+      "comoIdentificar": "Som baixo, tensão e orelhas recuadas.",
+      "oQueFazer": "Interrompa aproximação e dê espaço.",
+      "oQueEvitar": "Punir ou pegar à força.",
+      "quandoProcurarVeterinario": "Se for novo, recorrente ou acompanhado de dor."
+    },
+    {
+      "id": "morder-ou-beliscar",
+      "titulo": "Morder ou beliscar",
+      "imagem": "/tradutor/imagens/coelhos/morder-ou-beliscar.webp",
+      "resumo": "Pode ter diferentes funções.",
+      "significado": "Mordidas podem acompanhar defesa, exploração ou tentativa de afastar contato.",
+      "comoIdentificar": "Observe força, contexto e postura.",
+      "oQueFazer": "Interrompa interação e avalie gatilhos.",
+      "oQueEvitar": "Bater, gritar ou forçar contenção.",
+      "quandoProcurarVeterinario": "Se surgir de repente ou houver suspeita de dor."
+    },
+    {
+      "id": "esconder-se",
+      "titulo": "Esconder-se",
+      "imagem": "/tradutor/imagens/coelhos/esconder-se.webp",
+      "resumo": "É natural, mas pode acompanhar medo ou mal-estar.",
+      "significado": "Coelhos precisam de abrigo; esconder-se mais que o habitual pode indicar alteração.",
+      "comoIdentificar": "Permanência no esconderijo e mudanças de atividade.",
+      "oQueFazer": "Disponibilize abrigo e observe alimentação e fezes.",
+      "oQueEvitar": "Retirar o animal à força sem necessidade.",
+      "quandoProcurarVeterinario": "Procure rapidamente se parar de comer ou reduzir muito as fezes."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "mini-porcos",
+  "titulo": "Mini porcos",
+  "fontes": [
+    "https://vcahospitals.com/know-your-pet/behavior-of-mini-pigs",
+    "https://vcahospitals.com/fischer/know-your-pet/general-facts-about-mini-pigs",
+    "https://education.rspca.org.uk/en/web/rspca/adviceandwelfare/farm/pigs"
+  ],
+  "comportamentos": [
+    {
+      "id": "grunhidos-baixos",
+      "titulo": "Grunhidos baixos",
+      "imagem": "/tradutor/imagens/mini-porcos/grunhidos-baixos.webp",
+      "resumo": "Podem acompanhar comunicação ou conforto.",
+      "significado": "Sons graves podem ocorrer em repouso ou contato social.",
+      "comoIdentificar": "Vocalização baixa e postura habitual.",
+      "oQueFazer": "Observe contexto e respeite descanso.",
+      "oQueEvitar": "Presumir que todo grunhido indica felicidade.",
+      "quandoProcurarVeterinario": "Se houver mudança súbita na voz, apetite ou respiração."
+    },
+    {
+      "id": "grunhidos-repetidos",
+      "titulo": "Grunhidos repetidos",
+      "imagem": "/tradutor/imagens/mini-porcos/grunhidos-repetidos.webp",
+      "resumo": "Podem indicar expectativa ou interação.",
+      "significado": "Sons repetidos podem ocorrer na busca por alimento ou contato.",
+      "comoIdentificar": "Vocalizações sucessivas e aproximação.",
+      "oQueFazer": "Mantenha rotina e observe necessidades.",
+      "oQueEvitar": "Reforçar todo chamado com excesso de comida.",
+      "quandoProcurarVeterinario": "Se o som estiver associado a dor ou agitação incomum."
+    },
+    {
+      "id": "grito-alto",
+      "titulo": "Grito alto",
+      "imagem": "/tradutor/imagens/mini-porcos/grito-alto.webp",
+      "resumo": "Pode indicar medo, protesto ou dor.",
+      "significado": "Vocalização intensa pode ocorrer diante de contenção, ameaça ou desconforto.",
+      "comoIdentificar": "Som alto, tensão e tentativa de afastamento.",
+      "oQueFazer": "Interrompa estímulo e mantenha distância segura.",
+      "oQueEvitar": "Punir ou imobilizar à força.",
+      "quandoProcurarVeterinario": "Se houver dor, lesão ou gritos persistentes, procure atendimento."
+    },
+    {
+      "id": "fucar-o-chao",
+      "titulo": "Fuçar o chão",
+      "imagem": "/tradutor/imagens/mini-porcos/fucar-o-chao.webp",
+      "resumo": "É uma atividade natural de exploração.",
+      "significado": "Porcos investigam o solo com o focinho e procuram recursos.",
+      "comoIdentificar": "Movimentos do focinho remexendo material.",
+      "oQueFazer": "Ofereça área segura e materiais apropriados.",
+      "oQueEvitar": "Punir a exploração ou permitir acesso a lixo e produtos tóxicos.",
+      "quandoProcurarVeterinario": "Se houver feridas no focinho ou ingestão de objeto perigoso."
+    },
+    {
+      "id": "cheirar-o-ambiente",
+      "titulo": "Cheirar o ambiente",
+      "imagem": "/tradutor/imagens/mini-porcos/cheirar-o-ambiente.webp",
+      "resumo": "Pode indicar investigação.",
+      "significado": "O olfato auxilia o reconhecimento de objetos, pessoas e espaços.",
+      "comoIdentificar": "Focinho próximo a objetos e deslocamento exploratório.",
+      "oQueFazer": "Permita investigação segura.",
+      "oQueEvitar": "Oferecer produtos irritantes ou plantas desconhecidas.",
+      "quandoProcurarVeterinario": "Se houver secreção ou alteração respiratória."
+    },
+    {
+      "id": "abanar-o-rabo",
+      "titulo": "Abanar o rabo",
+      "imagem": "/tradutor/imagens/mini-porcos/abanar-o-rabo.webp",
+      "resumo": "Pode acompanhar atividade ou excitação.",
+      "significado": "Movimentos da cauda não identificam isoladamente uma emoção.",
+      "comoIdentificar": "Cauda em movimento; observe postura e vocalizações.",
+      "oQueFazer": "Avalie o conjunto de sinais.",
+      "oQueEvitar": "Presumir que o animal aceita contato.",
+      "quandoProcurarVeterinario": "Se houver lesão, dor ou mudança persistente."
+    },
+    {
+      "id": "orelhas-para-tras",
+      "titulo": "Orelhas para trás",
+      "imagem": "/tradutor/imagens/mini-porcos/orelhas-para-tras.webp",
+      "resumo": "Podem acompanhar insegurança ou tensão.",
+      "significado": "A posição das orelhas depende do contexto e da postura geral.",
+      "comoIdentificar": "Orelhas recuadas, afastamento ou rigidez.",
+      "oQueFazer": "Dê espaço e aproxime-se somente se seguro.",
+      "oQueEvitar": "Encurralar ou forçar contato.",
+      "quandoProcurarVeterinario": "Se houver dor nas orelhas ou alteração comportamental persistente."
+    },
+    {
+      "id": "corpo-rigido",
+      "titulo": "Corpo rígido",
+      "imagem": "/tradutor/imagens/mini-porcos/corpo-rigido.webp",
+      "resumo": "Pode indicar alerta ou tensão.",
+      "significado": "Rigidez pode acompanhar ameaça percebida ou desconforto físico.",
+      "comoIdentificar": "Pouco movimento, musculatura tensa e atenção ao estímulo.",
+      "oQueFazer": "Interrompa aproximação e mantenha distância.",
+      "oQueEvitar": "Confrontar ou tentar conter sozinho.",
+      "quandoProcurarVeterinario": "Se a rigidez persistir ou houver dor e dificuldade de andar."
+    },
+    {
+      "id": "deitar-de-lado",
+      "titulo": "Deitar de lado",
+      "imagem": "/tradutor/imagens/mini-porcos/deitar-de-lado.webp",
+      "resumo": "Pode indicar repouso.",
+      "significado": "Porcos podem descansar lateralmente em ambiente confortável.",
+      "comoIdentificar": "Corpo apoiado e respiração habitual.",
+      "oQueFazer": "Ofereça local confortável e ventilado.",
+      "oQueEvitar": "Forçar levantar ou confundir prostração com descanso.",
+      "quandoProcurarVeterinario": "Se não conseguir levantar ou respirar normalmente, procure atendimento imediato."
+    },
+    {
+      "id": "procurar-companhia",
+      "titulo": "Procurar companhia",
+      "imagem": "/tradutor/imagens/mini-porcos/procurar-companhia.webp",
+      "resumo": "Pode indicar interesse social.",
+      "significado": "Porcos são sociais e podem buscar contato com outros indivíduos.",
+      "comoIdentificar": "Aproximação espontânea e convivência sem tensão.",
+      "oQueFazer": "Promova interação segura e compatível.",
+      "oQueEvitar": "Forçar convivência ou ignorar disputas.",
+      "quandoProcurarVeterinario": "Se houver isolamento repentino, ferimentos ou conflitos recorrentes."
+    },
+    {
+      "id": "empurrar-com-o-focinho",
+      "titulo": "Empurrar com o focinho",
+      "imagem": "/tradutor/imagens/mini-porcos/empurrar-com-o-focinho.webp",
+      "resumo": "Pode indicar exploração ou tentativa de interação.",
+      "significado": "O focinho é usado para investigar e mover objetos; empurrões fortes podem representar risco.",
+      "comoIdentificar": "Contato do focinho com mãos, objetos ou pessoas.",
+      "oQueFazer": "Ofereça alternativas seguras de exploração e mantenha espaço.",
+      "oQueEvitar": "Estimular empurrões contra pessoas ou confrontar o animal.",
+      "quandoProcurarVeterinario": "Se houver mudança abrupta, agressões ou suspeita de dor."
+    },
+    {
+      "id": "brincar-e-explorar",
+      "titulo": "Brincar e explorar",
+      "imagem": "/tradutor/imagens/mini-porcos/brincar-e-explorar.webp",
+      "resumo": "Pode indicar atividade e interesse.",
+      "significado": "Exploração de objetos e ambientes permite expressar comportamentos naturais.",
+      "comoIdentificar": "Manipulação de objetos e deslocamentos voluntários.",
+      "oQueFazer": "Ofereça enriquecimento resistente e adequado ao porte.",
+      "oQueEvitar": "Usar objetos frágeis, pequenos ou tóxicos.",
+      "quandoProcurarVeterinario": "Se houver lesão, ingestão de objeto ou perda súbita de interesse."
+    }
+  ]
+}
