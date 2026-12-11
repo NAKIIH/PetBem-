@@ -22,7 +22,7 @@ src/
   components/tradutor/ Ilustracao, ComportamentoCard, ComportamentoPainel
   components/illustrations/  HeroPets.jsx, ToolIcons.jsx, MeuPetVazio.jsx, DiarioVazio.jsx, TradutorVazio.jsx
   components/illustrations/tradutor/ index.js (registro das ilustrações por postura; vazio)
-  content/tradutor/ carregador.js, validar.js, index.js, categorias.js (sem uso), <espécie>.js (7 arquivos: só registro de revisão), LEIA-ME.md
+  content/tradutor/ config.js, carregador.js, validar.js, index.js, categorias.js (sem uso), <espécie>.js (7 arquivos: só registro de revisão), LEIA-ME.md
   context/         PetsContext.jsx (animais + animal ativo), DiarioContext.jsx (registros), usePetFoto.js
   storage/         petStore.js, diarioStore.js (LocalStorage), fotoStore.js (IndexedDB), backup.js (JSON), ids.js
   data/            especies.js (configuração estrutural), idade.js (idade/peso/data), datas.js (calendário e datas ISO)
@@ -56,7 +56,7 @@ MVP sem login, mapas, IA, notificações ou busca de veterinários. O conteúdo 
 - Dados em `public/tradutor/` (index.json, dados/<espécie>.json, imagens/ com 83 WebP). Carregados por `fetch` sob demanda (`content/tradutor/carregador.js`): índice no início, só o JSON da espécie escolhida depois. Caminhos via `import.meta.env.BASE_URL`. Falhas não ficam em cache ("Tentar de novo").
 - IDs do perfil → índice: cao=cachorros, gato=gatos, ave=calopsitas, hamster=hamsters, coelho=coelhos, porquinho=porquinhos-da-india, miniporco=mini-porcos. IDs do Meu Pet/Diário não mudam. A seleção de espécie usa os títulos do índice (Aves aparece como Calopsitas).
 - `validar.js`: valida o esquema (campos string obrigatórios, ids únicos, fontes http/https); itens inválidos são descartados (aviso no console em dev). Não avalia nem altera textos.
-- Revisão profissional: `src/content/tradutor/<espécie>.js` = `{ validado, validadoPor, validadoEm }` (sem `itens`). `obterRevisao()`: versão publicada só mostra a espécie com `validado: true` + revisor + data; em `npm run dev` mostra todas com faixa "Prévia local". Nada é marcado como validado automaticamente.
+- Revisão profissional: `src/content/tradutor/<espécie>.js` = `{ validado, validadoPor, validadoEm }` (sem `itens`). `obterRevisao()`: `validado` continua falso até existir revisão real. `content/tradutor/config.js` → `MODO_PROTOTIPO = true` (projeto estudantil) mostra o conteúdo no build com aviso discreto de revisão veterinária pendente; com `false`, só espécies com `validado: true` + revisor + data aparecem (as demais ficam "em preparação"). Nada é marcado como validado automaticamente.
 - Interface: `pages/Tradutor.jsx` + `components/tradutor/` (`ComportamentoCard`, `ComportamentoPainel`, `Ilustracao` com imagem WebP e quadro tracejado se falhar). Desktop: painel lateral. Celular: painel inferior em `<dialog>` (rolagem, Fechar, Esc, foco volta ao card). Filtro de grupo aparece quando há mais de um (gatos).
 - Aviso permanente vem do `index.json`; fontes gerais aparecem como "Leitura complementar" (não validam cada comportamento).
 - Funciona sem cadastro. O animal ativo só sugere a espécie inicial; escolher outra espécie nunca altera o animal ativo. Nada é salvo.
