@@ -4,9 +4,9 @@
 - [x] 1. Base, navegação, tokens e componentes compartilhados
 - [x] 2. Página inicial (testada)
 - [x] 3. Meu Pet e persistência local (testada)
-- [x] 4. Diário (código criado; falta testar no VS Code)
-- [ ] 5. Tradutor
-- [ ] 6. Integração, backup, estados vazios/erro
+- [x] 4. Diário (testado)
+- [~] 5. Tradutor (83 comportamentos e imagens integrados; falta teste manual no VS Code e a revisão profissional registrada)
+- [x] 6. Integração, backup, estados vazios/erro (código criado; falta testar no VS Code)
 - [ ] 7. Revisão final e publicação
 
 ## Decisões
@@ -22,13 +22,20 @@
 - Diário: um registro por animal por dia, todas as categorias opcionais (ao menos uma). Comportamentos são etiquetas livres; as sugestões vêm só dos registros anteriores do próprio tutor. Alimentação, sono, atividades, estresse e observações são texto livre.
 - Diário sem interpretação: não há "humor", pontuação nem alertas automáticos.
 - O animal do Diário é o animal ativo; dá para trocá-lo ali mesmo (atualiza o ativo global).
+- Tradutor: o código não escreve nem altera os textos (vêm de public/tradutor/). Na versão publicada, cada espécie fica "em preparação" até o grupo registrar a revisão profissional em `src/content/tradutor/<espécie>.js`; em `npm run dev` há prévia local com aviso.
+- Tradutor: a espécie inicial vem do animal ativo (só leitura); filtro de grupo aparece quando há mais de um (gatos). Rótulos das espécies vêm do índice (Calopsitas no lugar de Aves).
+- Backup: a importação sempre substitui tudo (sem mesclar), com prévia e confirmação; evita conflitos de ID e é fácil de explicar. Exportar inclui as fotos em texto (data URL).
+- O painel de backup fica no Meu Pet (não há página nova); o Diário aponta para ele.
+- Ficha do pet mostra só as informações preenchidas (sem "Não informado" repetido nas etiquetas do topo).
 - Calendário com teclado (setas, Home/End, PageUp/PageDown); dias com registro têm marcador e texto para leitor de tela.
 
 ## Problemas conhecidos
 - Fontes carregam do Google Fonts (precisam de internet; há fontes de reserva).
-- As Etapas 3 e 4 foram verificadas com bundle esbuild e teste automatizado no Chromium (React 19 e roteador simulado); falta rodar com as dependências reais do projeto (React 18, react-router-dom).
-- Não há sincronização entre dispositivos nem backup ainda (Etapa 6). Limpar dados do navegador apaga animais e fotos.
+- As Etapas 3 a 6 foram verificadas com bundle esbuild e teste automatizado no Chromium (React 19 e roteador simulado); falta rodar com as dependências reais do projeto (React 18, react-router-dom).
+- Conteúdo do Tradutor convertido sem nova validação veterinária; revisão profissional recomendada antes de publicar. Algumas marcas marginais das pranchas podem exigir ajustes visuais.
+- Integração do Tradutor: build e checagem automática dos 83 itens/imagens feitos; teste visual, de teclado e em celular ainda pendentes no VS Code.
+- Não há sincronização entre dispositivos: o backup é manual. Limpar dados do navegador apaga animais e fotos (o site pede armazenamento persistente, mas o navegador decide).
 - Em PCs com Application Control, o Rollup nativo é bloqueado: usar `overrides` com `@rollup/wasm-node` no package.json (e `esbuild-wasm` se necessário).
 
 ## Próxima tarefa
-Testar o Diário no VS Code, salvar no GitHub e iniciar a Etapa 5 (Tradutor). Antes, o grupo precisa validar o conteúdo comportamental por espécie e enviar o mockup do Tradutor.
+Etapa 7: revisão visual, acessibilidade (inclui foco ao trocar de página e leitura de tela), responsividade, testes no VS Code com as dependências reais e publicação (Vercel ou GitHub Pages). Em paralelo, o grupo faz a revisão profissional do conteúdo do Tradutor e a registra (ver `src/content/tradutor/LEIA-ME.md`).
